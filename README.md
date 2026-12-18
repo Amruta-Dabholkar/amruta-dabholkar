@@ -34,7 +34,7 @@ Computer Engineering student building **deployed, measurable** AI projects: from
 | 🧞 **EduGenie** | Full-stack GenAI study companion: turns any textbook PDF into summaries, MCQ quizzes and a document-grounded chatbot | Hallucination-free answers from your own document · quiz analytics · secure auth<br>`Flask` `LLaMA 3.3 70B (Groq)` `MySQL` `Render` | [🔴 Live](https://edugenie-hiw6.onrender.com/) · [Code](https://github.com/Amruta-Dabholkar/EduGenie) |
 | 🔐 **CanaryAgent** | Deception-based tripwire for LLM apps: plants fake secrets and alerts when a prompt injection touches them | Stopped **9/9** successful attacks · **0/15** false alarms · **~0.5 ms** overhead · mapped to OWASP LLM Top 10 & MITRE ATLAS<br>`Python` `Streamlit` `SQLite` | [🔴 Live](https://canaryagent.streamlit.app) · [Code](https://github.com/Amruta-Dabholkar/canaryagent) |
 | 🏷️ **DataCred** | "Nutrition label" for datasets: a 0–100 trust score from completeness, freshness, source reliability and drift | Explainable score with plain-English report · KS-test drift detection<br>`Pandas` `SciPy` `Streamlit` | [🔴 Live](https://datacred.streamlit.app/) · [Code](https://github.com/Amruta-Dabholkar/DataCred) |
-| 🕵️ **Autonomous Research Agent** | Plans multi-step research, searches the web, scrapes pages and compiles a structured Markdown report | `Python` `LangChain` `Groq` | [Code](https://github.com/Amruta-Dabholkar/research-agent-python) |
+| 🕵️ **Autonomous Research Agent** | Plans multi-step research, searches the web, scrapes pages and compiles a structured Markdown report | `Python` `LangChain` `Groq` |[🔴 Live](https://research-agent-python.streamlit.app/) . [Code](https://github.com/Amruta-Dabholkar/research-agent-python) |
 | 🤖 **ML Journey** | End-to-end ML across 4 parts: EDA, feature engineering, regression and classification, tuning, ensembles and pipelines; plus IPL data analysis and statistical tests | `Scikit-Learn` `Pandas` `Seaborn` `SciPy` | [Code](https://github.com/Amruta-Dabholkar/ml-journey) |
 
 > CanaryAgent figures come from small-sample tests on self-written attacks against a local model; the repo's README documents the limitations.
@@ -45,7 +45,7 @@ Computer Engineering student building **deployed, measurable** AI projects: from
 
 | Role | Organization | Period |
 |---|---|---|
-| **AI Robotics & Motion Intelligence Intern** | IBM SkillsBuild × AICTE × BharatCares | Dec 2026 – Present |
+| **AI Robotics & Motion Intelligence Intern** | IBM SkillsBuild × AICTE × BharatCares | Dec 2026 – Jan 2027 |
 | **Cybersecurity & Ethical Hacking Intern** | Lenovo LEAP NextGen Scholar × BharatCares × AICTE | Dec 2026 – Jan 2027 |
 | **[Data Analytics with AI Intern](https://github.com/Amruta-Dabholkar/DataCred)** | IBM SkillsBuild × AICTE × BharatCares | Aug – Sep 2026 |
 | **[Generative AI & Agentic Systems Intern](https://github.com/Amruta-Dabholkar/Lenovo-LEAP-GenAI-Internship)** | Lenovo LEAP × BharatCares × Skill India | Jun – Jul 2026 |
