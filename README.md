@@ -8,7 +8,7 @@ Computer Engineering student building **deployed, measurable** AI projects: from
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amruta-dabholkar/)
 [![Portfolio](https://img.shields.io/badge/Live_Projects-Scroll_Down-6A0DAD?style=for-the-badge&logo=streamlit&logoColor=white)](#-featured-projects)
-[![Certificates](https://img.shields.io/badge/Certificates-14-success?style=for-the-badge&logo=academia&logoColor=white)](#-certifications)
+[![Certificates](https://img.shields.io/badge/Certificates-15-success?style=for-the-badge&logo=academia&logoColor=white)](#-certifications)
 
 </div>
 
