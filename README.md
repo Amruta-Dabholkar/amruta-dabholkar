@@ -79,7 +79,7 @@ Computer Engineering student building **deployed, measurable** AI projects: from
 - 📊 **Data Analytics with AI Academic Internship**, IBM SkillsBuild × AICTE
 
 <details>
-<summary><b>View all 14 certificates</b></summary>
+<summary><b>View all certificates</b></summary>
 
 | # | Certificate | Issuer | Date |
 |---|-------------|--------|------|
@@ -97,6 +97,8 @@ Computer Engineering student building **deployed, measurable** AI projects: from
 | 12 | 📊 AICTE \| IBM SkillsBuild Academic Internship — Data Analytics with AI | IBM SkillsBuild × BharatCares | Sep 2026 |
 | 13 | 🏅 Letter of Appreciation — University of Mumbai Youth Festival 2026 | Yashwantrao Bhonsale Institute of Technology | Aug 2026 |
 | 14 | 📊 AI Data Sprint 2026 | BharatCares × IBM SkillsBuild | Dec 2026 |
+| 15 | 📊 AI Robotics & Motion Intelligence Internship | BharatCares × IBM SkillsBuild | Dec 2026 |
+
 
 📁 [Certificate files](./certificates/)
 
